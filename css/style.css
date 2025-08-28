@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap');
+
+.wrapper{
+	overflow: hidden;
+	min-height: 100%;
+	position: relative;
+
+	display: flex;
+	flex-direction: column;
+}
+.wrapper > main{
+	flex-grow: 1;
+} 
+
+body{
+   font-family: "Lato";
+   background-color: rgb(88, 87, 86);
+   color: indianred;
+}
+
+[class*="_container"]{
+   max-width: 1170px;
+   padding-left: 15px;
+   padding-right: 15px;
+   margin: 0 auto; 
+}
+.page {}
+.page__container {
+   
+}
+
+.page__row {
+   padding: 15px;
+}
+.page__column {
+   display: flex;
+
+}
+
+.page__item {
+   margin: 0px -15px;
+   flex-wrap: wrap;
+   padding: 15px;
+}
+.item {
+ 
+}
+
+.item__image {
+   margin-bottom: 15px;
+   position: relative;
+   padding-bottom: 75.555556%; 
+}
+.item__image img{
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   object-fit: cover; 
+   /* object-fit: contain;  */
+   /* object-position: bottom; */
+}  
+
+
+.item__text {}
+
+/* .page {
+   padding: 50px;
+}
+.page__container {
+   max-width: 1170px;
+   padding-left: 15px;
+   padding-right: 15px;
+   margin: 0 auto; 
+} */
+.page__row {
+   /* display: flex;
+   margin: 0px -15px;
+   flex-wrap: wrap */
+}
+
+.page__column {
+   /* flex: 0 1 33.333%;
+   padding: 0px 15px; */
+   margin-bottom: 30px; 
+}
+.page__item {}
+
+/*!Pc first */
+@media ( max-width: 580px) {
+   .page__column {
+      flex: 0 1 50%;
+   }
+   .page__column:last-child {
+      flex: 1 1 100%;
+   }
+}  
+/* !Mobile first Можно використовувати не відразу */
+@media (min-width: 420px){
+   .page__row {  
+      display: flex;
+      margin: 0px -15px;
+      flex-wrap: wrap;
+}
+   .page__column {
+      flex: 0 1 33.333%;
+      padding: 0px 15px;
+   }  
+} 
+
+@media (min-width: 420px) and  ( max-width: 580px) {
+     .page__column {
+      flex: 0 1 50%;
+   }
+}
+
+
+/* !Адаптивна сітка */
+
+/* 
+/* !PC */
+@media (max-width:1199.98px){
+   [class*="_container"]{
+   /* max-width: 970px; */
+}
+}
+/* !Tablet */
+@media (max-width:990.98px){
+   [class*="_container"]{
+   /* max-width: 750px; */
+}
+}
+/* !Mobile */
+@media (max-width:767.98px){
+   [class*="_container"]{
+   /* max-width: 450px; */
+}
+}
+/* !Mobile Small  Додатковий*/
+/* @media (max-width:480px){
+   [class*="_container"]{
+   max-width: none;
+}
+} */
+
+
+
+
+
+
+
+
+
